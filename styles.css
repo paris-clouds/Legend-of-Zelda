@@ -26,6 +26,7 @@ header {
 .logo {
     font-size: 1.5rem;
     font-weight: bold;
+
 }
 
 /* NAVBAR */
@@ -43,6 +44,13 @@ header {
 
 .nav-links a:hover {
     color: #797bf1;
+}
+.nav-logo {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100px;
+    color: white;
 }
 
 /* HERO */
@@ -107,6 +115,11 @@ header {
     height: 120px;
     object-fit: cover;
 }
+.card i {
+    font-size: 30px;
+    color: #0b3d2e;
+    margin-bottom: 10px;
+}
 
 /* FULL WIDTH CARD */
 .full-width {
@@ -152,5 +165,11 @@ footer {
     .card img {
         width: 100%;
         height: auto;
+    }
+    .nav-logo {
+        width: 120px;
+        height: auto;
+        flex-direction: column;
+        margin: auto;
     }
 }
