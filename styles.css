@@ -47,7 +47,7 @@ header {
 }
 .nav-logo {
     justify-content: center;
-    align-items: center;
+    align-content: center;
     display: flex;
     width: 100px;
     color: white;
@@ -169,7 +169,8 @@ footer {
     .nav-logo {
         width: 120px;
         height: auto;
-        flex-direction: column;
         margin: auto;
+        align-content: center;
+        flex-direction: column;
     }
 }
